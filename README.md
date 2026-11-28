@@ -1,6 +1,6 @@
 # Classroom Control downloads
 
-ตัวติดตั้ง Classroom Control สำหรับ Windows x64 รุ่น 0.1.0 ดาวน์โหลดจาก [Releases ล่าสุด](https://github.com/kackker/classroom-control-downloads/releases/latest)
+ตัวติดตั้ง Classroom Control สำหรับ Windows x64 รุ่น 0.1.0 ดาวน์โหลดจาก [Release v0.1.0 (prerelease)](https://github.com/kackker/classroom-control-downloads/releases/tag/v0.1.0)
 
 - **Teacher Setup** ติดตั้งบนเครื่องครู
 - **Student Agent Setup** ติดตั้งโดยผู้ดูแลระบบบนเครื่องโรงเรียน
